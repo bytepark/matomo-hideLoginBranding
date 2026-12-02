@@ -17,7 +17,7 @@ including custom login plugins such as LoginSaml.
 
 ## Requirements
 
-- Matomo >= 5.14.0, < 6.0
+- Matomo >= 5.14.0, < 7.0 (Matomo 5 and Matomo 6)
 
 ## Installation
 
@@ -49,7 +49,7 @@ To restore the default behaviour, deactivate the plugin.
 
 ## Notes
 
-- The link filter matches the markup of Matomo 5.14 (`<span id="logo">` and `<p id="piwik">`).
+- The link filter matches the markup of Matomo 5.14 and 6.x (`<span id="logo">` and `<p id="piwik">`).
   If Matomo changes this markup, the filter just stops matching; nothing breaks.
   Check the login page after Matomo major updates.
 
